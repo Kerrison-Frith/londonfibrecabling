@@ -68,6 +68,19 @@
     });
   }
 
+  // Mobile call bar: show once the page's own call/quote buttons have scrolled away
+  var bar = document.querySelector('.call-bar');
+  var lead = document.querySelector('.hero-actions');
+  if (bar) {
+    if (lead && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        bar.classList.toggle('show', !entries[0].isIntersecting && entries[0].boundingClientRect.top < 0);
+      }).observe(lead);
+    } else {
+      bar.classList.add('show');
+    }
+  }
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();
