@@ -26,7 +26,7 @@ A fibre-only specialist, not a general electrical or IT contractor. It sells spe
 
 ## Operating Context
 
-Static HTML site (Tailwind via CDN, Google Fonts), 7 pages: home, four service pages, about, contact. Enquiries come by phone and contact form. Projects are site-based work in London commercial buildings.
+Static HTML site (shared assets/css/site.css and assets/js/site.js, self-hosted Barlow font), 7 pages: home, four service pages, about, contact. Enquiries come by phone and contact form. Projects are site-based work in London commercial buildings.
 
 ## Capabilities and Constraints
 
