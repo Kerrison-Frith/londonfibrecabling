@@ -36,6 +36,7 @@ Static HTML site (Tailwind via CDN, Google Fonts), 7 pages: home, four service p
 ## Brand Commitments
 
 - Name: London Fibre Cabling. Phone 0203 897 8225.
+- Visual direction (owner's choice, 2026-12-04): a polished, conventional trade-services look (navy, clear service sections, strong call/quote actions), executed at a high craft level rather than an unusual concept.
 
 ## Evidence on Hand
 
