@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T11:34:17+00:00",
+  "title": "Design System: London Fibre Cabling",
+  "extensions": {
+    "colorMeta": {
+      "navy-950": {
+        "role": "secondary",
+        "displayName": "Night Navy",
+        "canonical": "#0a1426",
+        "tonalRamp": [
+          "#080b11",
+          "#1f252f",
+          "#3a4251",
+          "#566276",
+          "#778398",
+          "#9ba6b7",
+          "#c2cad7",
+          "#eaeff8"
+        ]
+      },
+      "navy-900": {
+        "role": "secondary",
+        "displayName": "Riser Navy",
+        "canonical": "#0f1e36",
+        "tonalRamp": [
+          "#070b12",
+          "#1d2532",
+          "#374356",
+          "#52627c",
+          "#72839e",
+          "#98a6bc",
+          "#bfcadb",
+          "#e8effa"
+        ]
+      },
+      "navy-700": {
+        "role": "secondary",
+        "displayName": "Link Navy",
+        "canonical": "#22416a",
+        "tonalRamp": [
+          "#050b16",
+          "#172639",
+          "#2d4360",
+          "#45638a",
+          "#6684ae",
+          "#8ea7c9",
+          "#b8cbe5",
+          "#e3f0ff"
+        ]
+      },
+      "navy-600": {
+        "role": "secondary",
+        "displayName": "Icon Navy",
+        "canonical": "#2f5687",
+        "tonalRamp": [
+          "#040b18",
+          "#14263c",
+          "#294364",
+          "#3f6390",
+          "#6085b4",
+          "#89a7ce",
+          "#b5cbe9",
+          "#e1f0ff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#12203a",
+        "tonalRamp": [
+          "#070b13",
+          "#1e2533",
+          "#374257",
+          "#52627d",
+          "#7383a0",
+          "#98a6be",
+          "#bfcadc",
+          "#e8effb"
+        ]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Slate Body",
+        "canonical": "#3a4860",
+        "tonalRamp": [
+          "#080b12",
+          "#1f2531",
+          "#384253",
+          "#546279",
+          "#75839b",
+          "#9aa6ba",
+          "#c1cad9",
+          "#e9eff9"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#56647c",
+        "tonalRamp": [
+          "#080b11",
+          "#1f2530",
+          "#394252",
+          "#556277",
+          "#76839a",
+          "#9ba6b8",
+          "#c1cad8",
+          "#e9eff8"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dbe2ec",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232529",
+          "#3e4248",
+          "#5c6269",
+          "#7d838b",
+          "#a1a5ac",
+          "#c6c9ce",
+          "#eceff2"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "#c3cddb",
+        "tonalRamp": [
+          "#090b0e",
+          "#21252b",
+          "#3d424b",
+          "#5a626d",
+          "#7b838f",
+          "#9fa6af",
+          "#c4cad1",
+          "#ebeff4"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#f3f6fa",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404244",
+          "#5f6164",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "on-navy": {
+        "role": "neutral",
+        "displayName": "On-Navy",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "on-navy-2": {
+        "role": "neutral",
+        "displayName": "On-Navy Muted",
+        "canonical": "#b8c6db",
+        "tonalRamp": [
+          "#080b10",
+          "#20252e",
+          "#3a434f",
+          "#576273",
+          "#778395",
+          "#9ca6b4",
+          "#c2cad5",
+          "#eaeff6"
+        ]
+      },
+      "amber": {
+        "role": "primary",
+        "displayName": "Splice Amber",
+        "canonical": "#f6a823",
+        "tonalRamp": [
+          "#180600",
+          "#3c1c00",
+          "#643500",
+          "#905000",
+          "#b57200",
+          "#d09a4d",
+          "#eac18c",
+          "#ffeac8"
+        ]
+      },
+      "amber-hover": {
+        "role": "primary",
+        "displayName": "Lit Amber",
+        "canonical": "#ffb93f",
+        "tonalRamp": [
+          "#170700",
+          "#3a1e00",
+          "#613700",
+          "#8c5300",
+          "#b07500",
+          "#cc9c50",
+          "#e7c38e",
+          "#ffebc9"
+        ]
+      },
+      "amber-ink": {
+        "role": "primary",
+        "displayName": "Amber Ink",
+        "canonical": "#8a4f00",
+        "tonalRamp": [
+          "#160700",
+          "#381e02",
+          "#5f370a",
+          "#885318",
+          "#ac743d",
+          "#c99b71",
+          "#e5c2a3",
+          "#ffead6"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "Signal Green",
+        "canonical": "#1f7a4d",
+        "tonalRamp": [
+          "#001005",
+          "#052d19",
+          "#134e30",
+          "#24724a",
+          "#49946a",
+          "#7bb491",
+          "#abd5ba",
+          "#dbf6e5"
+        ]
+      },
+      "error": {
+        "role": "status",
+        "displayName": "Fault Red",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "#1e0000",
+          "#480a07",
+          "#771b15",
+          "#aa2e25",
+          "#d15447",
+          "#ea8476",
+          "#ffb2a7",
+          "#ffe0d8"
+        ]
+      },
+      "on-navy-line": {
+        "role": "neutral",
+        "displayName": "On-Navy Hairline",
+        "canonical": "rgba(184, 198, 219, 0.22)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero H1 only; inner page heroes use clamp(2.25rem, 4.6vw, 3.5rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "H3s and card titles."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero and page-hero introductions, max 36em."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels and small bold UI text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rest",
+        "value": "0 1px 2px rgba(10, 20, 38, 0.06), 0 8px 24px -8px rgba(10, 20, 38, 0.14)",
+        "purpose": "Form and aside cards at rest; service cards and related links on hover."
+      },
+      {
+        "name": "lifted",
+        "value": "0 2px 4px rgba(10, 20, 38, 0.08), 0 24px 48px -16px rgba(10, 20, 38, 0.32)",
+        "purpose": "Hero quote panel and services dropdown."
+      },
+      {
+        "name": "button",
+        "value": "0 1px 0 rgba(10, 20, 38, 0.12), 0 4px 12px -4px rgba(10, 20, 38, 0.35)",
+        "purpose": "Primary buttons only."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgba(246, 168, 35, 0.55)",
+        "purpose": "Focused form fields."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for every transition and entrance."
+      },
+      {
+        "name": "duration-field",
+        "value": "0.15s",
+        "purpose": "Field border and halo."
+      },
+      {
+        "name": "duration-menu",
+        "value": "0.18s",
+        "purpose": "Dropdown open and close."
+      },
+      {
+        "name": "duration-control",
+        "value": "0.2s",
+        "purpose": "Buttons, nav chevron, related links."
+      },
+      {
+        "name": "duration-card",
+        "value": "0.25s",
+        "purpose": "Card lift, arrow slide, FAQ toggle rotation."
+      },
+      {
+        "name": "duration-callbar",
+        "value": "0.3s",
+        "purpose": "Mobile call bar slide-in."
+      },
+      {
+        "name": "rise",
+        "value": "translateY(16px) to none, 0.9s, staggered 0.08s per step",
+        "purpose": "Hero entrance, transform only; disabled under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "520px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "1040px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Amber action button with navy text; the only filled button, used for every quote action.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Get a quote <svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-family:Barlow,system-ui,sans-serif;font-weight:700;font-size:1.0625rem;letter-spacing:0.005em;border-radius:var(--radius,6px);border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .2s cubic-bezier(0.16,1,0.3,1),border-color .2s cubic-bezier(0.16,1,0.3,1),color .2s cubic-bezier(0.16,1,0.3,1),transform .2s cubic-bezier(0.16,1,0.3,1)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid var(--amber,#f6a823);outline-offset:2px}.ds-btn-primary{background:var(--amber,#f6a823);color:var(--navy-950,#0a1426);box-shadow:0 1px 0 rgba(10,20,38,0.12),0 4px 12px -4px rgba(10,20,38,0.35)}.ds-btn-primary:hover{background:var(--amber-hover,#ffb93f)}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outlined white button for navy grounds; carries the phone action beside the primary.",
+      "html": "<div class=\"ds-navy\"><a class=\"ds-btn ds-btn-ghost\" href=\"#\">0203 897 8225</a></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-family:Barlow,system-ui,sans-serif;font-weight:700;font-size:1.0625rem;letter-spacing:0.005em;border-radius:var(--radius,6px);border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .2s cubic-bezier(0.16,1,0.3,1),border-color .2s cubic-bezier(0.16,1,0.3,1),color .2s cubic-bezier(0.16,1,0.3,1),transform .2s cubic-bezier(0.16,1,0.3,1)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid var(--amber,#f6a823);outline-offset:2px}.ds-navy{background:var(--navy-900,#0f1e36);padding:24px}.ds-btn-ghost{border-color:rgba(255,255,255,0.4);color:#fff;background:transparent}.ds-btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,0.06)}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action on light grounds, e.g. beside a split section head.",
+      "html": "<a class=\"ds-btn ds-btn-outline\" href=\"#\">Discuss a project</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-family:Barlow,system-ui,sans-serif;font-weight:700;font-size:1.0625rem;letter-spacing:0.005em;border-radius:var(--radius,6px);border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .2s cubic-bezier(0.16,1,0.3,1),border-color .2s cubic-bezier(0.16,1,0.3,1),color .2s cubic-bezier(0.16,1,0.3,1),transform .2s cubic-bezier(0.16,1,0.3,1)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid var(--amber,#f6a823);outline-offset:2px}.ds-btn-outline{border-color:var(--line-strong,#c3cddb);color:var(--ink,#12203a);background:#fff}.ds-btn-outline:hover{border-color:var(--navy-700,#22416a)}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled field with hairline border, navy hover and amber focus halo.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-pc\">Site postcode <span>(optional)</span></label><input id=\"ds-pc\" placeholder=\"e.g. EC2A 4NE\"></div>",
+      "css": ".ds-field{display:grid;gap:6px;max-width:360px;font-family:Barlow,system-ui,sans-serif}.ds-field label{font-weight:700;color:var(--ink,#12203a);font-size:0.9375rem}.ds-field label span{font-weight:400;color:var(--muted,#56647c)}.ds-field input{min-height:50px;padding:12px 14px;font:inherit;font-size:1.0625rem;color:var(--ink,#12203a);background:#fff;border:1.5px solid var(--line-strong,#c3cddb);border-radius:var(--radius,6px);transition:border-color .15s cubic-bezier(0.16,1,0.3,1),box-shadow .15s cubic-bezier(0.16,1,0.3,1)}.ds-field input:hover{border-color:var(--navy-600,#2f5687)}.ds-field input:focus{outline:none;border-color:var(--navy-700,#22416a);box-shadow:0 0 0 3px rgba(246,168,35,0.55)}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header nav links; current page gets a Cool Paper fill and an amber underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Home</a><a href=\"#\">Services</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;gap:4px;font-family:Barlow,system-ui,sans-serif;background:#fff;padding:8px;border-bottom:1px solid var(--line,#dbe2ec)}.ds-nav a{display:inline-flex;align-items:center;height:44px;padding:0 14px;font-size:1rem;color:var(--ink,#12203a);text-decoration:none;border-radius:var(--radius,6px)}.ds-nav a:hover,.ds-nav a[aria-current=page]{color:var(--navy-900,#0f1e36);background:var(--surface,#f3f6fa)}.ds-nav a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--amber,#f6a823);border-radius:6px 6px 0 0}.ds-nav a:focus-visible{outline:3px solid var(--amber,#f6a823);outline-offset:2px}"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "card-service",
+      "description": "Whole-card link with navy icon tile, amber-dot feature list and sliding text link; lifts on hover.",
+      "html": "<article class=\"ds-service\"><div class=\"ds-service-head\"><div class=\"ds-service-icon\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h6.5M15.5 12H22\"/><rect x=\"8.5\" y=\"9.5\" width=\"7\" height=\"5\" rx=\"1.5\"/><path d=\"M12 3.5v2.5M9 5l1.2 1.8M15 5l-1.2 1.8\"/></svg></div><h3><a href=\"#\">Fusion Splicing</a></h3></div><p>Permanent, low-loss joins made with Fujikura fusion splicers, protected, tray-managed and OTDR tested.</p><ul><li>Pigtail termination in panels</li><li>LC, SC and ST connectors</li></ul><span class=\"ds-tl\">More on fusion splicing <svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></span></article>",
+      "css": ".ds-service{position:relative;max-width:520px;display:flex;flex-direction:column;padding:32px;font-family:Barlow,system-ui,sans-serif;color:var(--body,#3a4860);background:#fff;border:1px solid var(--line,#dbe2ec);border-radius:var(--radius-lg,10px);transition:border-color .25s cubic-bezier(0.16,1,0.3,1),box-shadow .25s cubic-bezier(0.16,1,0.3,1),transform .25s cubic-bezier(0.16,1,0.3,1)}.ds-service:hover{border-color:var(--line-strong,#c3cddb);box-shadow:0 1px 2px rgba(10,20,38,0.06),0 8px 24px -8px rgba(10,20,38,0.14);transform:translateY(-2px)}.ds-service-head{display:flex;align-items:center;gap:18px;margin-bottom:16px}.ds-service-icon{width:56px;height:56px;border-radius:6px;background:var(--navy-900,#0f1e36);color:var(--amber,#f6a823);display:grid;place-items:center;flex:none}.ds-service h3{margin:0;font-size:1.5rem;font-weight:700;letter-spacing:-0.015em;color:var(--ink,#12203a)}.ds-service h3 a{color:inherit;text-decoration:none}.ds-service h3 a::after{content:'';position:absolute;inset:0}.ds-service ul{list-style:none;padding:16px 0 0;margin:0 0 24px;border-top:1px solid var(--line,#dbe2ec);display:grid;gap:8px}.ds-service li{display:flex;gap:10px;align-items:center}.ds-service li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--amber,#f6a823)}.ds-tl{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--navy-700,#22416a)}.ds-tl svg{transition:transform .25s cubic-bezier(0.16,1,0.3,1)}.ds-service:hover .ds-tl svg{transform:translateX(4px)}"
+    },
+    {
+      "name": "Urgent Service Tile",
+      "kind": "chip",
+      "refersTo": "tag-urgent",
+      "description": "Inverted amber icon tile plus pale amber pill tag marking the emergency service.",
+      "html": "<div class=\"ds-urgent\"><div class=\"ds-urgent-icon\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 17h4l1.2-2h3.3l1 4.5 1.5-12 1.3 8H22\"/><path d=\"M2 21h20\"/></svg></div><span class=\"ds-tag\">Link down? Call us</span></div>",
+      "css": ".ds-urgent{display:flex;align-items:center;gap:18px;font-family:Barlow,system-ui,sans-serif}.ds-urgent-icon{width:56px;height:56px;border-radius:6px;background:var(--amber,#f6a823);color:var(--navy-950,#0a1426);display:grid;place-items:center}.ds-tag{font-size:0.8125rem;font-weight:700;color:var(--amber-ink,#8a4f00);background:#fff3dc;border:1px solid #f7d79c;padding:3px 10px;border-radius:999px}"
+    },
+    {
+      "name": "CTA Band",
+      "kind": "custom",
+      "refersTo": "card-aside-dark",
+      "description": "Navy closing band with the fibre-route drawing, a large tabular phone number and the primary quote button.",
+      "html": "<section class=\"ds-cta\"><svg class=\"ds-lines\" viewBox=\"0 0 1000 560\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 470C200 470 260 300 430 300S640 410 780 360 920 140 1000 120\" stroke=\"#f6a823\" stroke-width=\"2.5\"/><path d=\"M0 500C220 500 280 340 450 340S660 440 800 395 940 190 1000 175\" stroke=\"#5f82b3\" stroke-width=\"1.5\"/><path d=\"M0 530C240 530 300 380 470 380S680 470 820 430 960 240 1000 230\" stroke=\"#3d5f8c\" stroke-width=\"1.5\"/><circle cx=\"430\" cy=\"300\" r=\"6\" fill=\"#0f1e36\" stroke=\"#f6a823\" stroke-width=\"2.5\"/><circle cx=\"780\" cy=\"360\" r=\"6\" fill=\"#0f1e36\" stroke=\"#f6a823\" stroke-width=\"2.5\"/></svg><div class=\"ds-cta-in\"><h2>Fibre on your next job?</h2><a class=\"ds-phone\" href=\"#\">0203 897 8225</a><a class=\"ds-cta-btn\" href=\"#\">Request a quote</a></div></section>",
+      "css": ".ds-cta{position:relative;overflow:hidden;isolation:isolate;background:var(--navy-900,#0f1e36);color:var(--on-navy-2,#b8c6db);padding:48px 32px;font-family:Barlow,system-ui,sans-serif}.ds-lines{position:absolute;z-index:-1;right:-4%;bottom:-40%;width:80%;opacity:0.4}.ds-cta-in{display:flex;flex-wrap:wrap;align-items:center;gap:24px}.ds-cta h2{margin:0;color:#fff;font-size:2rem;font-weight:700;letter-spacing:-0.015em;flex-basis:100%}.ds-phone{font-size:2rem;font-weight:700;color:#fff;text-decoration:none;font-variant-numeric:tabular-nums}.ds-phone:hover{color:var(--amber,#f6a823)}.ds-cta-btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;font-weight:700;background:var(--amber,#f6a823);color:var(--navy-950,#0a1426);border-radius:6px;text-decoration:none}.ds-cta-btn:hover{background:var(--amber-hover,#ffb93f)}.ds-cta a:focus-visible{outline:3px solid var(--amber,#f6a823);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Certified Handover",
+    "overview": "This is the trade-services category standard played straight, by the owner's choice: a sharp, conventional fibre-contractor site whose job is clarity and trust at a glance. Nothing in it is a concept to decode. Deep navy grounds the moments that sell (hero, closing call band, footer); white and a cool off-white carry the reading; one high-visibility amber is spent on the actions that win work and on a few marks of proof. The craft is in the execution: one typeface tuned tightly, hairline structure, soft shadows that only appear where something can be clicked or filled in, and a single authored line-icon family.\n\nDensity is moderate and practical. Sections breathe on a fluid vertical rhythm, content sits in a 1200px container, and every page closes on a phone number and a quote button. The one ornamental device is the fibre-route drawing: four smooth cable runs with two amber splice nodes, drawn behind navy grounds. It is the system's signature and stays in the background.\n\nThe site is static HTML with one stylesheet (tokens on `:root`) and self-hosted Barlow. Case-study, client-review and job-photo sections are **planned slots, not yet built**: the home page carries a marked insertion point between the kit section and the FAQ, and no placeholder or invented proof may fill it. When those sections are built they inherit this system (white or surface ground, `lg` cards, hairline borders) rather than introducing a new one.",
+    "keyCharacteristics": [
+      "Navy grounds for selling moments; white and cool off-white for reading.",
+      "One amber accent, reserved for primary actions and proof marks, always with navy text on it.",
+      "Barlow only, at two real weights (400, 700); headings heavy with tight negative tracking.",
+      "Small radius (6px controls, 10px containers), hairline borders, soft navy-tinted shadows.",
+      "Authored 24px line icons at one stroke weight (1.75), drawn inline.",
+      "The fibre-route drawing as the single signature ornament."
+    ],
+    "rules": [
+      {
+        "name": "The Navy On Amber Rule",
+        "body": "Text on amber is always Night Navy (`navy-950`), never white. Amber never carries body text and never fills a section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Spent Accent Rule",
+        "body": "Amber marks an action or a proof point. If a new element is neither, it does not get amber.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Only 400 and 700 are loaded. Anything meant to read as emphasis is 700; nothing else is a real weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Phone Rule",
+        "body": "Every phone number is set in tabular figures and in Ink or On-Navy at 700.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Shadow Rule",
+        "body": "Shadows are blurred and navy-tinted, never hard offset blocks. Cards on a page are flat and bordered at rest unless they hold a form or a call to action.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep amber for primary actions, proof marks, focus and the final step; set navy (#0a1426) text on it.",
+      "Do end every page with a navy band carrying the phone number and an amber quote button.",
+      "Do draw new icons in the existing family: 24px viewBox, stroke-only, 1.75 stroke, round caps and joins, inline SVG.",
+      "Do use 6px radius on controls and 10px on containers.",
+      "Do set every phone number in tabular figures.",
+      "Do build the planned case-study, review and job-photo sections only from real material, in the marked slot, on white or Cool Paper grounds with `lg` cards.",
+      "Do animate entrances with transform only (rise 16px, 0.9s, staggered 80ms) and honour reduced motion."
+    ],
+    "donts": [
+      "Don't put white text on amber, or use amber as a section ground.",
+      "Don't use hard offset shadows; shadows stay soft and navy-tinted.",
+      "Don't add a second typeface or a weight other than 400 or 700.",
+      "Don't add uppercase eyebrow labels above headings; uppercase is limited to footer column headings and the wordmark tagline.",
+      "Don't use emoji or icon-font glyphs in place of the line icons.",
+      "Don't fill the case-study, review or photo slots with placeholder or invented content."
+    ]
+  }
+}
